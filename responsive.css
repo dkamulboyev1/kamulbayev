@@ -1,0 +1,50 @@
+@media (max-width:768px) {
+    .card{
+        width: 49%;
+    }
+    .about-content{
+        flex-direction: column !important;
+    } 
+    .about-content img{
+        width: 100%;
+    }
+}
+@media (max-width:600px) {
+    .card{
+        width: 100%;
+    }
+}
+@media (max-width:580px){
+    .nav{
+        flex-direction: column;
+    }
+    .container{
+        margin-bottom: 20px;
+    }
+}
+@media (max-width:450px) {
+    ul{
+        width: 100%;
+        flex-wrap: wrap;
+    }
+    li{
+        width: 45%;
+    }
+    
+}
+.logo{
+    color: white;
+    text-decoration: none;
+    transition: font-size 300ms;
+}
+.logo:hover{
+    font-size: 2rem;
+    /* transform: scale(1. 1) !important; */
+} 
+.menu a:hover {
+    /* text-decoration: none; */
+    /* color: white; */
+    font-weight: 500;
+    font-size: 20px;
+    transition: font-size 0.3s;
+}

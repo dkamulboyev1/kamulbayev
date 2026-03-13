@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./index.css">
+  <link rel="stylesheet" href="./responsive.css">
+</head>
+<body>
+  <header>
+        <div class="nav">
+            <!-- <div class="logo">TravelUZ</div> -->
+            <a href="#" class="logo">TravelUZ</a>
+            <ul class="menu">
+                <li><a href="index.html" class="index">Bosh sahifa</a></li>
+                <li><a href="about.html" class="about">Biz haqimizda</a></li>
+                <li><a href="gallery.html" class="gallery">Galereya</a></li>
+                <li><a href="contact.html" class="contact">Aloqa</a></li>
+            </ul>
+        </div>
+    </header>
+    <div class="loader" id="loader" style="display: none;"></div>
+    <div class="container" id="container">
+        <h1 class="animate">
+            Keyingi Sarguzashtingizni <span>TravelUz</span> bilan kashf eting
+        </h1>
+        <p class="animate delay-1">Ajoyib sayohat manzillarini kashf qiling, sayohatlarni oson bron qiling va umr bo‘yi esda qoladigan xotiralar yarating. Sizning sayohatingiz shu yerdan boshlanadi.</p>
+        <div class="hero-buttons animate delay-2">
+            <a href="#destinations" class="btn">Manzillarni ko‘rish<a>
+            <a href="#" class="btn btn-outline">Video ko‘rish</a>
+        </div>
+        <div class="search-box animate delay-3">
+            <input type="text" placeholder="Qayerga sayohat qilmoqchisiz?">
+            <button id="myButton">Qidirish</button>
+        </div>
+    </div>
+    <footer>
+        <p>&copy; TravelUZ</p>
+    </footer>
+    <script>
+        const button=document.getElementById("myButton");
+        const loader=document.getElementById("loader");
+        const container=document.getElementById("container");
+        button.addEventListener("click",function (){
+            container.style.display="none";
+            loader.style.display="block";
+            setTimeout(()=>{
+                container.style.display="inline";
+                loader.style.display="none";
+            }, 3000);
+            });   
+    </script>
+</body>
+</html>
